@@ -69,6 +69,7 @@ in `plugins/marlon-agentic/` and holds your own general skills, for every projec
 | Skill | What for |
 |---|---|
 | `marlon-agentic:state-machine-audit` | finds an app's explicit and implicit state machines, documents them in `docs/state-machines.md`, proves which invalid states and transitions are reachable (retries, races, duplicate webhooks), then files issues and fixes them test-first |
+| `/marlon-agentic:clipboard` | you run it after Claude drafts a message (LinkedIn, email, chat): it proofreads your edit, if you pasted one, and copies the text to the macOS clipboard. Claude never starts it on its own |
 
 It also carries the two sound hooks in the table above
 (`plugins/marlon-agentic/hooks/hooks.json`), so they come with the plugin
